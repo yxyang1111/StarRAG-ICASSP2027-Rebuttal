@@ -1,1 +1,1 @@
-# StarRAG-ICASSP2027-Rebuttal
+![StarRAG Leak-Free Controlled Evaluation](rebuttal_leak_free_benchmark.png)
